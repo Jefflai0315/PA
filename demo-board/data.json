@@ -1,14 +1,37 @@
 {
   "meta": {
     "title": "PAHQ networking session",
-    "updated": "2026-03-18 15:10"
+    "updated": "2026-03-18 18:29"
   },
   "sections": [
     {
       "key": "A",
       "title": "Image → Image (enhance with full context)",
       "description": "Enhanced avatars with background/mood/style. Pairs images from assets/A/before and assets/A/after by filename.",
-      "cards": []
+      "cards": [
+        {
+          "title": "Gemini_Generated_Image_yugug5yugug5yugu",
+          "tags": [
+            "before/after",
+            "context"
+          ],
+          "status": "done",
+          "prompt": "",
+          "notes": "",
+          "media": [
+            {
+              "type": "image",
+              "src": "./assets/A/before/Gemini_Generated_Image_yugug5yugug5yugu.png",
+              "caption": "Before"
+            },
+            {
+              "type": "image",
+              "src": "./assets/A/after/Gemini_Generated_Image_yugug5yugug5yugu.png",
+              "caption": "After"
+            }
+          ]
+        }
+      ]
     },
     {
       "key": "B",

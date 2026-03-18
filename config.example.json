@@ -1,0 +1,64 @@
+{
+  "common": {
+    "max_side": 1024,
+    "quality": 82,
+    "async_mode": false
+  },
+  "tasks": [
+    {
+      "name": "improve_avatar_seedream",
+      "type": "seedream",
+      "enabled": true,
+      "input_dir": "inputs/seedream/improve",
+      "output_dir": "generated/seedream/improve",
+      "publish": {
+        "enabled": true,
+        "section": "A"
+      },
+      "prompt": "Keep the model's pose unchanged. Change material to clear water/glass. Refraction not reflection.",
+      "size": "2304*1728",
+      "timeout_s": 600
+    },
+    {
+      "name": "avatar_to_animation_seedance",
+      "type": "seedance",
+      "enabled": false,
+      "input_dir": "inputs/seedance/anim",
+      "output_dir": "generated/seedance/anim",
+      "publish": {
+        "enabled": true,
+        "section": "B"
+      },
+      "prompt": "Slow zoom on twitching paws dreaming, cut to wide shot as owner gently places a chew toy beside it",
+      "duration": 5,
+      "camera_fixed": false,
+      "seed": -1,
+      "timeout_s": 900
+    },
+    {
+      "name": "kpop_dance_wan_v2v",
+      "type": "wan_v2v",
+      "enabled": false,
+      "output_dir": "generated/wan/kpop",
+      "publish": {
+        "enabled": true,
+        "section": "D"
+      },
+      "timeout_s": 900,
+      "duration": 5,
+      "strength": 0.9,
+      "seed": -1,
+      "flow_shift": 3,
+      "guidance_scale": 5,
+      "num_inference_steps": 30,
+      "negative_prompt": "",
+      "items": [
+        {
+          "video_url": "https://example.com/input.mp4",
+          "prompt": "In a bustling city square, a girl is dancing at sunset..."
+        }
+      ]
+    }
+  ]
+}
+
