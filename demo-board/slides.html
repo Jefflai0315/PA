@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PA AI Avatar Slides</title>
+    <link rel="stylesheet" href="./slides.css" />
+  </head>
+  <body>
+    <header class="deckbar">
+      <div class="deckbar__left">
+        <div class="deckbar__title" id="deckTitle">PA AI Avatar Slides</div>
+        <div class="deckbar__meta" id="deckMeta"></div>
+      </div>
+      <div class="deckbar__right">
+        <button class="btn" id="btnPrev" type="button" title="Previous (←)">←</button>
+        <button class="btn btn--primary" id="btnNext" type="button" title="Next (→)">→</button>
+        <div class="counter" id="counter"></div>
+        <button class="btn" id="btnOverview" type="button" title="Overview (O)">Overview</button>
+        <button class="btn" id="btnFullscreen" type="button" title="Fullscreen (F)">Fullscreen</button>
+      </div>
+    </header>
+
+    <main class="stage" id="stage">
+      <div class="loading" id="loading">Loading slides…</div>
+    </main>
+
+    <aside class="overview" id="overview" aria-hidden="true">
+      <div class="overview__head">
+        <div class="overview__title">Overview</div>
+        <div class="overview__hint">Click a slide to jump • Esc to close</div>
+      </div>
+      <div class="overview__grid" id="overviewGrid"></div>
+    </aside>
+
+    <template id="tplSlide">
+      <section class="slide">
+        <div class="slide__top">
+          <div class="slide__kicker"></div>
+          <h1 class="slide__title"></h1>
+          <div class="slide__desc"></div>
+        </div>
+        <div class="slide__content">
+          <div class="slide__media"></div>
+          <div class="slide__text">
+            <div class="block">
+              <div class="block__k">Prompt</div>
+              <pre class="block__v block__v--mono slide__prompt"></pre>
+            </div>
+            <div class="block">
+              <div class="block__k">Notes</div>
+              <div class="block__v slide__notes"></div>
+            </div>
+            <div class="tags slide__tags"></div>
+          </div>
+        </div>
+        <div class="slide__footer">
+          <div class="slide__footerLeft"></div>
+          <div class="slide__footerRight"></div>
+        </div>
+      </section>
+    </template>
+
+    <template id="tplMedia">
+      <figure class="media">
+        <div class="media__frame"></div>
+        <figcaption class="media__cap"></figcaption>
+      </figure>
+    </template>
+
+    <script src="./slides.js"></script>
+  </body>
+</html>
+

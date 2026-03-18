@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PA AI Avatar Demo Board</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap">
+        <div class="brand">
+          <div class="brand__title">PA AI Avatar Demo Board</div>
+          <div class="brand__subtitle">
+            A–G: enhancement • animation • reference dance • story • mining • bonus • takeaway
+          </div>
+        </div>
+        <div class="topbar__actions">
+          <a class="btn" href="./README.md" target="_blank" rel="noreferrer">How to prep</a>
+          <button class="btn btn--primary" id="btnReload" type="button">Reload data</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero">
+        <div class="hero__left">
+          <h1>Show results fast, explain clearly.</h1>
+          <p>
+            This board reads <code>data.json</code> and renders each demo section with before/after images,
+            short videos, prompts, and notes. Prep is file-based so it’s reliable under time pressure.
+          </p>
+          <div class="hero__meta" id="meta"></div>
+        </div>
+        <div class="hero__right">
+          <div class="callout">
+            <div class="callout__title">Presenter tip</div>
+            <div class="callout__body">
+              Keep the live demo small (3–6 items), and show the rest as pre-generated results. This makes the
+              talk feel “instant” even if generation queues exist.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls">
+        <div class="search">
+          <input id="q" type="search" placeholder="Filter (e.g. A, forest, kpop, prompt, mining…)" />
+        </div>
+        <div class="toggles">
+          <label class="toggle"><input type="checkbox" id="hideEmpty" /> Hide empty cards</label>
+          <label class="toggle"><input type="checkbox" id="compact" /> Compact view</label>
+        </div>
+      </section>
+
+      <div id="content" class="content"></div>
+    </main>
+
+    <footer class="footer wrap">
+      <div>
+        <span class="muted">Local demo board. Edit</span> <code>data.json</code>
+        <span class="muted">or run</span> <code>scripts/build-manifest.py</code><span class="muted">.</span>
+      </div>
+    </footer>
+
+    <template id="tplSection">
+      <section class="section">
+        <div class="section__head">
+          <h2 class="section__title"></h2>
+          <div class="section__desc muted"></div>
+        </div>
+        <div class="grid"></div>
+      </section>
+    </template>
+
+    <template id="tplCard">
+      <article class="card" data-has-media="0">
+        <div class="card__head">
+          <div class="card__title"></div>
+          <div class="card__badges"></div>
+        </div>
+        <div class="card__media"></div>
+        <div class="card__body">
+          <div class="kv">
+            <div class="kv__k">Prompt</div>
+            <pre class="kv__v kv__v--mono card__prompt"></pre>
+          </div>
+          <div class="kv">
+            <div class="kv__k">Notes</div>
+            <div class="kv__v card__notes"></div>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "PAHQ networking session",
+    "updated": "2026-03-18 15:10"
+  },
+  "sections": [
+    {
+      "key": "A",
+      "title": "Image → Image (enhance with full context)",
+      "description": "Enhanced avatars with background/mood/style. Pairs images from assets/A/before and assets/A/after by filename.",
+      "cards": []
+    },
+    {
+      "key": "B",
+      "title": "Image → Video (simple 5s action)",
+      "description": "Clips discovered in assets/B.",
+      "cards": []
+    },
+    {
+      "key": "C",
+      "title": "Funny mode (Image → Video + reference dance)",
+      "description": "Pairs videos from assets/C/reference and assets/C/result by filename.",
+      "cards": []
+    },
+    {
+      "key": "D",
+      "title": "30s story (stitching clips + context engineering)",
+      "description": "Final story videos discovered in assets/D.",
+      "cards": []
+    },
+    {
+      "key": "E",
+      "title": "Mining (take the best moments)",
+      "description": "Highlights discovered in assets/E.",
+      "cards": []
+    },
+    {
+      "key": "F",
+      "title": "Bonus info (tools + prompting learning path)",
+      "description": "Keep these as a few clean, readable cards.",
+      "cards": [
+        {
+          "title": "Good vs bad prompt",
+          "tags": [
+            "education"
+          ],
+          "status": "pending",
+          "prompt": "Bad: make it nice\nGood: subject + scene + mood + style + camera + do/don't",
+          "notes": "Add your preferred resources + your own tool stack notes.",
+          "media": []
+        }
+      ]
+    },
+    {
+      "key": "G",
+      "title": "Takeaway (what they should do next)",
+      "description": "End with a short checklist people can reuse.",
+      "cards": [
+        {
+          "title": "5-step checklist",
+          "tags": [
+            "takeaway"
+          ],
+          "status": "pending",
+          "prompt": "1) Identity\n2) Scene + mood\n3) Style + camera\n4) Do/don't\n5) Iterate one variable at a time",
+          "notes": "",
+          "media": []
+        }
+      ]
+    }
+  ]
+}

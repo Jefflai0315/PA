@@ -1,0 +1,29 @@
+0. image to image generation (nano banana - descriptive language)
+
+1.image to image improve! 
+- add background and pose for video generation later
+- make front, back and side view
+
+- type of image, the character description, lighting and animation styles
+2. avatar image to animation (image to video)
+
+3. avatar image to kpop dancing video (image to video dancing)
+- another exmaple: The robot suddenly snaps a mechanical hatch mouth open and gobbles the buttlefly. instantly, the robot's glass flash bright blue and its entire metal body starts glowing with intense blue energy from the inside. Smoke puffs out from the joins. unexpected, funny, dynamic lighting transformation, high energy, rigid metal textures
+ - choose wide camera shots: Camera executes a smooth, cinematic pan to the right , following the length of the stone bridge. as the camera moves, the massive wall of blue fog swirls and dissipates, revealing a colossal, glowing orange dragon eye opening in the darkness. the lighting shifts dramatically as the eye illuminates the bridge. high quality, strong parallax effect, epic scale. 3d animation style.
+
+
+4. image to video story generation (video in sequence)
+ - a curious girl exploring in the forest when all of a sudden, a mysterious blue light emerges in the background. 
+ - a bright, mysterious blue light suddenly flares up from inside the stone passageway on the right. The girl's expression instantly shifts from a smile to startled curiousity. She turns her head sharply to the right to look at tje light. Cinematic lighting change, high tension, 3D animation style. (lighting, mood, animation style)
+
+
+ 5. the image to video sequence
+ - also generate an end frame so we have full control how the video starts and finishes.
+
+ 6. mining. do no need everything, we generated, we just crop out what we need and what we like. 
+ Bonus
+ 1. give them example where to go learn how to get better at prompting, 
+ 2. some of the models, tool i use, 
+ 3. choosing models, from different pricing and country. 
+ (show them what a bad prompt and good prompt looks)
+ 4. master level prompt: context, subject, outfit, background, style, donot ( in json), reference is strong enough , we dont need to over prompt it , just tell it what we want. 
